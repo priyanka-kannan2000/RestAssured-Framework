@@ -1,0 +1,3 @@
+<!ELEMENT Configuration (Appenders)>
+<!ATTLIST Configuration status NMTOKEN #REQUIRED>
+<!ELEMENT Appenders (#PCDATA)>
